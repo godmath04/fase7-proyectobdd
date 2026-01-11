@@ -1,8 +1,8 @@
-# Sistema de Gestión de Catequesis - Fase 4
+# Sistema de Gestión de Catequesis - Fase 7
 
-Este proyecto consiste en una aplicación web desarrollada en **Python (Flask)** que interactúa con una base de datos **Microsoft SQL Server**. Implementa un sistema CRUD (Crear, Leer, Actualizar, Eliminar) para la gestión de personas en procesos de catequesis.
+Este proyecto consiste en una aplicación web desarrollada en **Python (Flask)** que interactúa con una base de datos **Mongo DB**. Implementa un sistema CRUD (Crear, Leer, Actualizar, Eliminar) para la gestión de personas en procesos de catequesis.
 
-Proyecto desarrollado como parte de la **Fase 4 del Proyecto Integrador**.
+Proyecto desarrollado como parte de la **Fase 7 del Proyecto Integrador**.
 
 ## 👥 Equipo de Trabajo [6 - 5620]
 * **Jorge Ramos**
